@@ -1,0 +1,23 @@
+# Ignore Node.js dependencies
+node_modules/
+
+# Ignore SQLite database files
+*.db
+
+# Ignore logs
+*.log
+
+# Ignore compiled Python files (if any)
+__pycache__/
+*.pyc
+
+# Ignore environment/config files
+.env
+
+# Ignore OS/system files
+.DS_Store
+Thumbs.db
+
+# Ignore VSCode settings and virtual environments
+.vscode/
+.venv/
